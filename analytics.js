@@ -42,13 +42,9 @@
     });
     gtag("js", new Date());
     gtag("config", id, {
-      send_page_view: false, allow_google_signals: false,
+      send_page_view: true, allow_google_signals: false,
       allow_ad_personalization_signals: false, linker: { accept_incoming: false },
       cookie_expires: 15552000, cookie_update: false,
-      page_location: "https://wildreserve.co.za/", page_referrer: "",
-      page_title: "WildReserve"
-    });
-    gtag("event", "page_view", {
       page_location: "https://wildreserve.co.za/", page_referrer: "",
       page_title: "WildReserve"
     });
